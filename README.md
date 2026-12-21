@@ -109,6 +109,7 @@ Refer to the curated catalog below to install and configure software for your sp
 - **[Tongyi (通义千问)](https://tongyi.aliyun.com/)** `[Tier: A]` - Alibaba's assistant optimized for million-token documents & audio/video summaries.
 - **[Pi](https://pi.ai/)** `[Tier: A]` - High-EQ conversational assistant by Inflection AI.
 - **[Meta AI for Mac](https://ai.meta.com/)** `[Tier: Beta]` - Desktop window context capture, system-wide cross-app dictation & deep research.
+- **[ReMynd](https://remyndai.com)** - Desktop app that gives your computer local photographic memory for you and your AI agents. Stored on your computer by default, with local transcription and zero-retention cloud AI endpoints.
 
 ---
 
